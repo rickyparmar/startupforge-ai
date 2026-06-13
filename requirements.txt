@@ -1,0 +1,19 @@
+# Core AI Framework
+crewai[tools]>=0.100.0
+crewai-tools>=0.40.0
+
+# API Layer
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+
+# UI Layer
+streamlit>=1.45.0
+
+# PDF Export
+fpdf2>=2.8.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Data handling
+pydantic>=2.11.0

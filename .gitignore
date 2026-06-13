@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.env
+
+venv/
+.venv/
+
+data/history/
+data/exports/
+
+.streamlit/secrets.toml
+
+*.pdf
+
+.idea/
+.vscode/
